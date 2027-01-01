@@ -3,5 +3,3 @@ Name: Hassan Sohail
 Department: computer science 
 Semester: 1
 Goal: Improve my programming skills
-Department: Computer Science
-Semester: 1
