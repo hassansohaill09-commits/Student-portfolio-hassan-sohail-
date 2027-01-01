@@ -2,3 +2,4 @@ Student Portfolio
 Name: Hassan Sohail 
 Department: computer science 
 Semester: 1
+Goal: Improve my programming skills
